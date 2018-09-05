@@ -1,4 +1,3 @@
-# Facebook
 
 ## Developer account
 

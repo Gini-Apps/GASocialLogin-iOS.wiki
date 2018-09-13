@@ -1,15 +1,13 @@
 **GASocialLogin** is a mobile library for iOS that designed to easy implementation of connection with social media.
 
-# Features
-
-* Easy log in with social media
-* Save last token 
-
 # Support
-
 GASocialLogin support the following social login:
 * Facebook
 * Google
+
+# Features
+* Easy log in with social media
+* Easy handling AppDelegate for every social media framework 
 
 # Requirements:
 * iOS 9.0+ 
@@ -17,7 +15,6 @@ GASocialLogin support the following social login:
 * Swift 4.1+
 
 # Installation:
-
 ### CocoaPods
 CocoaPods is a dependency manager for Cocoa projects. You can install it with the following command:
 ```
@@ -40,7 +37,6 @@ $ pod install
 ```
 
 # How to Use:
-
 Call to configure with the servises configuration you want at the application didFinishLaunchingWithOptions,
 Than call to GASocialLogin.shard.application(application, didFinishLaunchingWithOptions: launchOptions).
 
@@ -68,6 +64,5 @@ func application(_ app: UIApplication, open url: URL, options: [UIApplicationOpe
 ```
 
 # Guides:
-
 * **[Facebook](https://github.com/shay-somech/GASocialLogin/wiki/Facebook)**
 * **[Google](https://github.com/shay-somech/GASocialLogin/wiki/Google)**

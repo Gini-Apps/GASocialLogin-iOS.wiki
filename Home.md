@@ -5,6 +5,12 @@
 * Easy log in with social media
 * Save last token 
 
+# Support
+
+GASocialLogin support the following social login:
+* Facebook
+* Google
+
 # Requirements:
 * iOS 9.0+ 
 * Xcode 9.4+

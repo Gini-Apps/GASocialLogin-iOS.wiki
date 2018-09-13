@@ -17,13 +17,35 @@ pod 'GASocialLogin/Facebook'
 ### Step 2: Use framework
 
 * Import GASocialLogin
-* Call to facebook login
+* Create GAFacebookLoginConfiguration with the facebook URLScheme
+* Add the GAFacebookLoginConfiguration to GASocialLogin.configure(using:) method  
+* Implement the GASocialLogin application didFinishLaunchingWithOptions
+* Implement the GASocialLogin application open url with options
 
 ```swift
 import GASocialLogin
+
+func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool 
+{
+        // Override point for customization after application launch.
+        let facebookConfiguration = GAFacebookLoginConfiguration(facebookURLScheme: "your-app-facebookURLScheme")
+
+        GASocialLogin.configure(using: [facebookConfiguration])
+        GASocialLogin.application(application, didFinishLaunchingWithOptions: launchOptions)
         
-GASocialLogin.GAFacebookLoginService.shard.loginUser(from: self) {  (result) in
-// do something  with  result
+        return true
 }
 
+func application(_ app: UIApplication, open url: URL, options: [UIApplicationOpenURLOptionsKey : Any] = [:]) -> Bool
+{
+        return GASocialLogin.application(app, open: url, options: options)
+}   
+```
+To use connect with facebook Implement the GASocialLogin facebookLoginService login user
+
+```swift
+GASocialLogin.shard.facebookLoginService?.loginUser(from: self) {  (result) in
+    
+     // do something  with  result  
+}
 ```

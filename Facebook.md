@@ -14,7 +14,7 @@ Add the facebook sub-pod to your project pod file
 ```
 pod 'GASocialLogin/Facebook'
 ```
-### Step 2: Use framework
+### Step 2: Add facebook to the configure method
 
 * Import GASocialLogin
 * Create GAFacebookLoginConfiguration with the facebook URLScheme
@@ -41,6 +41,7 @@ func application(_ app: UIApplication, open url: URL, options: [UIApplicationOpe
         return GASocialLogin.application(app, open: url, options: options)
 }   
 ```
+### Step 3: Use connect with facebook
 To use connect with facebook Implement the GASocialLogin facebookLoginService login user
 
 ```swift
